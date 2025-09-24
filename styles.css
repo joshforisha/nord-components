@@ -1,0 +1,160 @@
+:root {
+  font-size: 16px;
+
+  /* Colors */
+  --nord0: #2e3440; /* Polar Night 1 */
+  --nord1: #3b4252; /* Polar Night 2 */
+  --nord2: #434c5e; /* Polar Night 3 */
+  --nord3: #4c566a; /* Polar Night 4 */
+  --nord4: #d8dee9; /* Snow Storm 1 */
+  --nord5: #e5e9f0; /* Snow Storm 2 */
+  --nord6: #eceff4; /* Snow Storm 3 */
+  --nord7: #8fbcbb; /* Frost 1 */
+  --nord8: #88c0d0; /* Frost 2 */
+  --nord9: #81a1c1; /* Frost 3 */
+  --nord10: #5e81ac; /* Frost 4 */
+  --nord11: #b3616a; /* Aurora 1: Red */
+  --nord12: #d08770; /* Aurora 2: Orange */
+  --nord13: #ebcb8b; /* Aurora 3: Yellow */
+  --nord14: #a3be8c; /* Aurora 4: Green */
+  --nord15: #b48ead; /* Aurora 5: Purple */
+
+  /* Color Aliases */
+  --nordA: var(--nord10);
+  --nordB: var(--nord11);
+  --nordC: var(--nord12);
+  --nordD: var(--nord13);
+  --nordE: var(--nord14);
+  --nordF: var(--nord15);
+  --red: var(--nord11);
+  --orange: var(--nord12);
+  --yellow: var(--nord13);
+  --green: var(--nord14);
+  --purple: var(--nord15);
+
+  /* Auxiliary Colors */
+  --dark: rgb(36 41 51); /* foreground: nord6 */
+  --gray: rgb(123 136 161);
+  --light-gray: rgb(184, 194, 215);
+  --light: rgb(242 244 248); /* foreground: nord3 */
+
+  /* Functional Colors */
+  --shadow: color-mix(in srgb, var(--light-gray), transparent 75%);
+
+  /* Fonts */
+  --humanist-fonts: Seravek, 'Gill Sans Nova', Ubuntu, Calibri, 'DejaVu Sans', source-sans-pro, sans-serif;
+  --monospace-fonts: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+  --rounded-sans-fonts: ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', 'Arial Rounded MT Bold', Calibri, source-sans-pro, sans-serif;
+
+  /* Sizes */
+  --huge: 4rem;
+  --large: 2rem;
+  --medium: 1rem;
+  --small: 0.5rem;
+  --tiny: 0.25rem;
+  --max-content-width: 50rem;
+  --min-control-height: 44px;
+
+  /* Speeds */
+  --fast: 100ms ease-in-out;
+  --slow: 250ms ease-in-out;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: var(--gray);
+  text-decoration-color: color-mix(in srgb, var(--nord3), transparent 75%);
+  text-underline-offset: 2px;
+}
+
+blockquote {
+  border-left: 0.2em solid var(--gray);
+  color: var(--gray);
+  padding-left: 1.25rem;
+}
+
+/* Content elements */
+blockquote, h1, h2, h3, h4, h5, ol, p, ul {
+  margin-inline: auto;
+  max-width: var(--max-content-width);
+}
+
+body {
+  font-family: var(--rounded-sans-fonts);
+  margin: 0;
+  padding: var(--medium);
+}
+
+code {
+  background-color: var(--nord6);
+  border-radius: var(--tiny);
+  font-family: var(--monospace-fonts);
+  font-size: 0.85em;
+  font-weight: 500;
+  padding: 0.2em 0.4em;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--humanist-fonts);
+  margin-block: 1em 0;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5em;
+  font-weight: 500;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2em;
+  font-weight: 400;
+  text-align: center;
+}
+
+h3 {
+  font-size: 1.5em;
+  font-weight: 400;
+}
+
+h4 {
+  font-size: 1.25em;
+  font-weight: 500;
+}
+
+h5 {
+  font-size: 1.125em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+p {
+  line-height: 1.5;
+}
+
+section {
+  background-color: white;
+  border-radius: var(--small);
+  box-shadow: var(--shadow) 0 4px 6px, var(--shadow) 0 5px 7px;
+  margin-block-start: var(--huge);
+  margin-inline: auto;
+  max-width: var(--max-content-width);
+  padding: var(--large);
+
+  h2:first-child {
+    margin-top: 0;
+  }
+}
+
+@media screen and (hover: hover) {
+  a {
+    transition: text-decoration-color var(--fast);
+
+    &:hover {
+      text-decoration-color: currentColor;
+    }
+  }
+}

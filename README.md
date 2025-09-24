@@ -1,2 +1,3 @@
-# nord-components
-Web components for the Nord theme
+# Nord Components
+
+Web components for the [Nord theme](https://nordtheme.com)
